@@ -22,6 +22,7 @@
   <!-- RimWorld 1.7 (Waylith): .NET 10 mit Referenz-Assemblies aus NuGet -->
   <PropertyGroup Condition="'$(RimWorldVersion)' == '1.7'">
     <TargetFramework>net10.0</TargetFramework>
+    <PublishDir>$(MSBuildProjectDirectory)/../publish/$(RimWorldVersion)/Assemblies/</PublishDir>
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
 

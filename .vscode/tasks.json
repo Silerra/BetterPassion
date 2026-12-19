@@ -64,6 +64,7 @@
         "--exclude", ".git/",
         "--exclude", ".vscode/",
         "--exclude", "src/",
+        "--exclude", "publish/",
         "${workspaceFolder}/About",
         "${workspaceFolder}/1.5",
         "${workspaceFolder}/1.6",
