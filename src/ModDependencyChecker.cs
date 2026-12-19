@@ -1,4 +1,3 @@
-using System.Linq;
 using RimWorld;
 using Verse;
 
@@ -6,7 +5,9 @@ namespace BetterPassionIcons
 {
     public class ModDependencyChecker : GameComponent
     {
-        private bool checkedDependencies = false;
+        private const string HarmonyPackageId = "brrainz.harmony";
+
+        private bool checkedDependencies;
 
         public ModDependencyChecker(Game game) { }
 
@@ -19,25 +20,11 @@ namespace BetterPassionIcons
 
             checkedDependencies = true;
 
-            // Liste der akzeptierten Mods
-            string[] requiredMods = new string[]
+            if (!ModsConfig.IsActive(HarmonyPackageId))
             {
-                "Graphics Settings+",
-                "Performance Fish",
-                "[Silerra] High quality textures"
-            };
-
-            // Überprüfen, ob mindestens eine der Mods geladen ist
-            bool isDependencySatisfied = ModsConfig.ActiveModsInLoadOrder.Any(mod => requiredMods.Contains(mod.Name));
-
-            if (!isDependencySatisfied)
-            {
-                Messages.Message($"Damit BetterPassionIcons funktioniert, benötigt dieser mindestens eine der folgenden Mods: {requiredMods[0]}, {requiredMods[1]} oder {requiredMods[2]}.", MessageTypeDefOf.RejectInput, historical: false);
-                Log.Warning($"[BetterPassionIcons] Keine kompatible Mod gefunden! Bitte installiere eine der folgenden Mods: {requiredMods[0]}, {requiredMods[1]} oder {requiredMods[2]}.");
-            }
-            else
-            {
-                Log.Message("[BetterPassionIcons] Kompatible Mod gefunden. Mod funktioniert wie erwartet.");
+                const string message = "Better Passion benötigt Harmony (brrainz.harmony). Bitte installiere und aktiviere Harmony.";
+                Log.Error($"[BetterPassionIcons] {message}");
+                Messages.Message(message, MessageTypeDefOf.RejectInput, historical: false);
             }
         }
     }
