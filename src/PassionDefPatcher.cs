@@ -30,7 +30,7 @@ namespace BetterPassionIcons
         private static void ReplaceField(Type type, string fieldName, object value)
         {
             Log.Message($"Attempting to replace field {fieldName} in type {type.FullName}");
-            FieldInfo field = type.GetField(fieldName, BindingFlags.Static | BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
+            FieldInfo? field = type.GetField(fieldName, BindingFlags.Static | BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
             if (field == null)
             {
                 Log.Error($"Field {fieldName} not found in type {type.FullName}");

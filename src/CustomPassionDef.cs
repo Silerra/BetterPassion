@@ -7,12 +7,12 @@ namespace BetterPassionIcons
 {
     public class CustomPassionDef : Def // ← Geänderter Klassenname
     {
-        public string iconPath; // Kein "?" (nicht-nullable für XML)
+        public string iconPath = string.Empty; // Kein "?" (nicht-nullable für XML)
 
         [Unsaved]
-        private Texture2D icon;
+        private Texture2D? icon;
 
-        public Texture2D Icon
+        public Texture2D? Icon
         {
             get
             {
