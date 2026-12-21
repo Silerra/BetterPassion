@@ -1,0 +1,13 @@
+Macht die Leidenschafts-Symbole (Passions) im Arbeitstab besser sichtbar durch angepasste Icons und besser unterscheidbare Farben.
+
+Hinweis:
+Ab RimWorld 1.7 ist Harmony die einzige benötigte Abhängigkeit.
+Für RimWorld 1.5 und 1.6 benötigt der Mod zusätzlich einen der folgenden Mods: Graphics Settings+, Performance Fish oder die von mir aktualisierte Version [Silerra] High quality textures.
+
+Wegen der dynamischen Abhängigkeit konnte ich diese nicht auf üblichem Wege einbinden, da es sonst bei alternativen Mods zu Fehlermeldungen kommen würde.
+
+Funktioniert mit:
+[FSF] Complex Jobs
+
+Funktioniert nicht:
+Vanilla Expanded Skills

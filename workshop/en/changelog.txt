@@ -1,0 +1,7 @@
+[h2]RimWorld 1.7 Support[/h2]
+[h3]Version 1.0.0[/h3]
+[list]
+[*][b]Compatibility with RimWorld 1.7:[/b] The mod has been adapted to RimWorld 1.7.
+[*][b]Harmony only on 1.7:[/b] For RimWorld 1.7, Harmony is now the only required dependency. The additional texture mod dependency remains only for RimWorld 1.5 and 1.6.
+[*][b]Mod version:[/b] Added mod version 1.0.0 to About.xml.
+[/list]

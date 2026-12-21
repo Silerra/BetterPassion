@@ -1,0 +1,16 @@
+Update: 21 Jun, 2025 @ 4:35pm
+PassionDef Patch
+Patch Notes for Version 1.6
+- Compatibility with RimWorld 1.6:
+  The mod has been adapted to the new RimWorld version.
+- Removal of PassionDef XML:
+  The definition of own Passion-Defs via XML led to error messages in RimWorld 1.6. This has been fixed by simply removing them for 1.6.
+- Icon update:
+  Custom Passion icons are now replaced directly via the textures.
+[Auto-generated text]: Update on 6/22/2025 1:35:23 AM.
+
+Update: 31 Mar, 2025 @ 11:25am
+[Auto-generated text]: Update on 3/31/2025 8:24:57 PM.
+
+Update: 31 Mar, 2025 @ 9:43am
+[Auto-generated text]: Initial upload.

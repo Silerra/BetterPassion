@@ -1,0 +1,7 @@
+[h2]RimWorld-1.7-Unterstützung[/h2]
+[h3]Version 1.0.0[/h3]
+[list]
+[*][b]Kompatibilität mit RimWorld 1.7:[/b] Der Mod wurde an RimWorld 1.7 angepasst.
+[*][b]Nur Harmony unter 1.7:[/b] Ab RimWorld 1.7 ist Harmony die einzige benötigte Abhängigkeit. Die zusätzliche Texturmod-Abhängigkeit gilt nur noch für RimWorld 1.5 und 1.6.
+[*][b]Mod-Version:[/b] Versionsnummer 1.0.0 in der About.xml ergänzt.
+[/list]

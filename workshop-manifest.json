@@ -1,0 +1,23 @@
+{
+  "appId": 294100,
+  "publishedFileId": 3455715769,
+  "contentFolder": "publish",
+  "previewFile": "publish/About/preview.png",
+  "visibility": "public",
+  "tags": ["Mod", "1.5", "1.6", "1.7"],
+  "defaultLanguage": "english",
+  "languages": [
+    {
+      "lang": "english",
+      "title": "Better Passion",
+      "descriptionFile": "workshop/en/description.txt",
+      "changelogFile": "workshop/en/changelog.txt"
+    },
+    {
+      "lang": "german",
+      "title": "Better Passion",
+      "descriptionFile": "workshop/de/description.txt",
+      "changelogFile": "workshop/de/changelog.txt"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Makes the passion icons (Passions) in the Work tab more visible with adapted icons and more distinguishable colors.
+
+Note:
+For RimWorld 1.7, Harmony is the only required dependency.
+For RimWorld 1.5 and 1.6, the mod additionally requires one of the following mods: Graphics Settings+, Performance Fish or my updated version [Silerra] High quality textures.
+
+Due to the dynamic dependency, I couldn't include these in the usual way, as this would result in error messages with alternative mods.
+
+Compatible with:
+[FSF] Complex Jobs
+
+Not compatible with:
+Vanilla Expanded Skills
