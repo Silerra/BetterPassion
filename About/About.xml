@@ -3,6 +3,7 @@
   <name>Better Passion</name>
   <author>Silerra</author>
   <packageId>de.Silerra.BetterPassion</packageId>
+  <modVersion>1.0.0</modVersion>
   <description>Macht die Leidenschafts-Symbole (Passions) im Work-Tab besser sichtbar durch angepasste Icons und besser unterscheidbare Farben.</description>
   
   <!-- Unterstützte RimWorld-Versionen -->
