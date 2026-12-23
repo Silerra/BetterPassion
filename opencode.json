@@ -8,6 +8,7 @@
     { "action": "external_directory", "resource": "~/.projects/BetterPassion/*", "effect": "allow" },
     { "action": "external_directory", "resource": "~/.projects/HighQualityTextures/*", "effect": "allow" },
     { "action": "external_directory", "resource": "~/.projects/MesaIntelTexturePatch/*", "effect": "allow" },
+    { "action": "external_directory", "resource": "/tmp/opencode/*", "effect": "allow" },
     { "action": "edit", "resource": "~/.config/unity3d/Ludeon Studios/RimWorld by Ludeon Studios/*", "effect": "ask" },
     { "action": "edit", "resource": "~/.local/share/Steam/steamapps/common/RimWorld/*", "effect": "ask" },
     { "action": "edit", "resource": "~/.local/share/Steam/steamapps/workshop/content/294100/*", "effect": "ask" },
